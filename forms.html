@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms Webpage</title>
+    </head>
+    <body>
+        <h1>Student Registration Form</h1>
+        <form action="/server">
+            <label for="1">First Name:  </label>
+            <input type="text" id="1" placeholder="Enter your surname/first name" />
+        </br>
+
+        <lablel for="2">Second Name:   </lablel>
+        <input type="text" id="2" placeholder="Enter your second name" name="Name" />
+    </br>
+    <label for="3">Email:   </label>
+        <input type="email" id="3" placeholder="Enter your email" />
+</br> 
+<h1>Select Your Courses Below</h1>
+<label for="4">BTECH</label>
+<input type="radio" id="4" name="course" Value="Btech">
+</br>
+<label for="5">BBA</label>
+<input type="radio" id="5" name="course" Value="BBA">
+</br>
+<label for="6">BCA</label>
+<input type="radio" id="6" name="course" Value="BCA">
+</br>
+<h2>Select BTech Courses</h2>
+<select name="Btech Courses" id="10">
+    <option value="CSE">CSE</option>
+    <option value="IT">IT</option>
+    <option value="ECE">ECE</option>
+    <option value="EEE">EEE</option>
+</select>
+<h3>Select Age </h3>
+<lable for="7">Above 18 age</lable>
+<input type="checkbox" id="7" name="age" value="above 18">  
+</br>
+<label for="8">Below 18 age</label>
+<input type="checkbox" id="8" name="age" value="below 18">
+</br>
+<lable for="9">Provide your feedback:</lable>
+</br>
+<textarea id="9" name="feedback" placeholder="Enter your feedback" rows="4" cols="10"></textarea>
+</br>
+<button type="submit">Submit</button>
+</br>
+
+        <button type="reset">Reset</button>
+        </form>
+    </body>
+</html>
